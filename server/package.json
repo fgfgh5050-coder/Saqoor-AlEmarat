@@ -1,0 +1,12 @@
+{
+  "name": "saqoor-alemarat-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Online services foundation for Saqoor AlEmarat",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
